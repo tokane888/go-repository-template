@@ -32,7 +32,7 @@ jobs:
           fetch-depth: 1
 
       - name: Install golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
           install-only: true
